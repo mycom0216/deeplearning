@@ -1,2 +1,2 @@
 # deeplearning
-pandas, numpy, matplotlib
+pandas, numpy, matplotlib 기초
